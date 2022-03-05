@@ -1,1 +1,1 @@
-# **Copyright 2022 Ferrisgram.org**
+![FerrisGram](https://raw.githubusercontent.com/ferrisgram/logos/new-logo/textual-logo/ferrisgram-textual.png)
